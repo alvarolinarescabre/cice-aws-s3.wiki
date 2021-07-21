@@ -2,3 +2,5 @@
 
 
 * [Práctica No. 1](https://github.com/alvarolinarescabre/cice-aws-s3/wiki/Pr%C3%A1ctica-No.-1)
+* [Práctica No. 2](https://github.com/alvarolinarescabre/cice-aws-s3/wiki/Pr%C3%A1ctica-No.-2)
+* [Práctica No. 3](https://github.com/alvarolinarescabre/cice-aws-s3/wiki/Pr%C3%A1ctica-No.-3)
